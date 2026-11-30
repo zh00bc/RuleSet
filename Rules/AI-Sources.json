@@ -8,7 +8,7 @@
     "azure_webpubsub": "Dedicated-prefix wildcard; broader than numeric regex"
   },
   "counts": {
-    "sukka": 59,
+    "sukka": 60,
     "supplement": 58,
     "voice_ip": 442
   },
@@ -16,7 +16,7 @@
     "IP-ASN,399358"
   ],
   "files": {
-    "AI-Sukka.list": "3d3f14359c5b3a4b96fcc872bb7d254a51343877f601e066416560f5f4b4ec0b",
+    "AI-Sukka.list": "ffcf17a57846fefd9837b2342b4298b26405a25f2ee9ea007281edafc1fd253b",
     "AI-Supplement.list": "366d9af49ec011f8d6e9e2dbb5e55d7055ff88c4bbf3553c9facfb3c629e155d",
     "AI-Voice-IP.list": "45cfb1e5d9faa664cf73b0794ffb59202032736276c294cd26e256afd33b5abc"
   },
@@ -38,7 +38,7 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/openai.json"
     },
     "sukka_domains": {
-      "sha256": "407f909cbe02d5ae7061ddf182ac1c6441a3a2c19c1273774fea44984279d935",
+      "sha256": "0d132d0204160dbb6344fdbc54634a9a1ffe5af228e3e6219b0b5e2fd19a46f6",
       "url": "https://ruleset.skk.moe/List/non_ip/ai.conf"
     },
     "sukka_voice": {
