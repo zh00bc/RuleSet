@@ -38,11 +38,11 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/openai.json"
     },
     "sukka_domains": {
-      "sha256": "0d132d0204160dbb6344fdbc54634a9a1ffe5af228e3e6219b0b5e2fd19a46f6",
+      "sha256": "235c63db85c703a8d9ba0296d0cdd25a6d9cec536a28205d1e10d4f30d2fd8f9",
       "url": "https://ruleset.skk.moe/List/non_ip/ai.conf"
     },
     "sukka_voice": {
-      "sha256": "28d368841d2d61afd9432644642e015aef87ed47bc60058c3a8fe98e939096ec",
+      "sha256": "dff2d7e843e10cb1c50760a2fea5b6be39d7dfd0d839ed0d9e0c0754907654f8",
       "url": "https://ruleset.skk.moe/List/ip/ai.conf"
     }
   }
