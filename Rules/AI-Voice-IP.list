@@ -145,6 +145,7 @@ IP-CIDR,20.12.176.106/32,no-resolve
 IP-CIDR,20.12.192.217/32,no-resolve
 IP-CIDR,20.12.214.56/32,no-resolve
 IP-CIDR,20.12.234.67/32,no-resolve
+IP-CIDR,20.120.83.0/32,no-resolve
 IP-CIDR,20.124.184.226/32,no-resolve
 IP-CIDR,20.124.193.23/32,no-resolve
 IP-CIDR,20.125.120.177/32,no-resolve

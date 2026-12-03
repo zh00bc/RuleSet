@@ -10,7 +10,7 @@
   "counts": {
     "sukka": 60,
     "supplement": 58,
-    "voice_ip": 572
+    "voice_ip": 573
   },
   "excluded_voice_rules": [
     "IP-ASN,399358"
@@ -18,7 +18,7 @@
   "files": {
     "AI-Sukka.list": "ffcf17a57846fefd9837b2342b4298b26405a25f2ee9ea007281edafc1fd253b",
     "AI-Supplement.list": "366d9af49ec011f8d6e9e2dbb5e55d7055ff88c4bbf3553c9facfb3c629e155d",
-    "AI-Voice-IP.list": "1e23926d8e2cb226d784e3b639f1d5e2676737a93310557ee2df0f06de5af8b8"
+    "AI-Voice-IP.list": "e3324cb7c0b4cca556d3d62ad5d96fb3442e9425149daf9ec643c093712f0359"
   },
   "licenses": {
     "MetaCubeX/meta-rules-dat": "GPL-3.0",
@@ -42,7 +42,7 @@
       "url": "https://ruleset.skk.moe/List/non_ip/ai.conf"
     },
     "sukka_voice": {
-      "sha256": "7c82d981f7d9520fd5e781e397bcfd595d329bde72cddddb14cc7145c4f7fe29",
+      "sha256": "4d7082832e6d41acabfd7296beb307265710f2bc3e0e62671dbfd0e391815ac5",
       "url": "https://ruleset.skk.moe/List/ip/ai.conf"
     }
   }
