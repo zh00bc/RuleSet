@@ -1,6 +1,6 @@
 {
   "checks": {
-    "all_provider_domain_samples": 178,
+    "all_provider_domain_samples": 180,
     "negative_domain_samples": 14,
     "positive_domain_samples": 19
   },
@@ -34,7 +34,7 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google-gemini.json"
     },
     "openai": {
-      "sha256": "2f4fd1bbdd7405282ffaa76f112ba30cce36b519349848fc821f68bb3b784b76",
+      "sha256": "03e9dbeccd09341c1f116f1009945e872038449e1957c4fd77fa15b3af1f88d5",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/openai.json"
     },
     "sukka_domains": {
