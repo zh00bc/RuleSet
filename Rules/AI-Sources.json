@@ -1,6 +1,6 @@
 {
   "checks": {
-    "all_provider_domain_samples": 176,
+    "all_provider_domain_samples": 178,
     "negative_domain_samples": 14,
     "positive_domain_samples": 19
   },
@@ -30,7 +30,7 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/anthropic.json"
     },
     "google-gemini": {
-      "sha256": "10723219b1d63411e694738d4ff97da97ea6dbef7d89ee0b0cfe690f4b2e4d06",
+      "sha256": "2a25a2bba988ce35ce07834a7249b8b67aacf73f8f6cbd81f8843cad7a154146",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google-gemini.json"
     },
     "openai": {
