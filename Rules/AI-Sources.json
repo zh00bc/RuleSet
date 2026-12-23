@@ -8,16 +8,16 @@
     "azure_webpubsub": "Dedicated-prefix wildcard; broader than numeric regex"
   },
   "counts": {
-    "sukka": 60,
-    "supplement": 68,
+    "sukka": 61,
+    "supplement": 67,
     "voice_ip": 853
   },
   "excluded_voice_rules": [
     "IP-ASN,399358"
   ],
   "files": {
-    "AI-Sukka.list": "ffcf17a57846fefd9837b2342b4298b26405a25f2ee9ea007281edafc1fd253b",
-    "AI-Supplement.list": "277198eaec8ee40ebd26527363f789a1d9404b36d251e287206200205020fa22",
+    "AI-Sukka.list": "f43f14ebf7ce411bd47f44bd89056efebf02cc3984b5dcc83e51b92686633246",
+    "AI-Supplement.list": "60d7481d05d90f96b50618bfa089c5cccdf4d3e17e5017e954f5bf6246e6bfaa",
     "AI-Voice-IP.list": "4e536288ea28cdc3bd60977f5ee1fa18049c3caaf9b5b54a19f47c1f14b4d205"
   },
   "licenses": {
@@ -38,7 +38,7 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/openai.json"
     },
     "sukka_domains": {
-      "sha256": "cecfa96f2a39520713944b1779abeb576168547297087bc589b8c36c3b120c89",
+      "sha256": "0a9e0ca7dba5142ca9027a18b4f8dcada585605d218196bd28d7ac895a9f83a8",
       "url": "https://ruleset.skk.moe/List/non_ip/ai.conf"
     },
     "sukka_voice": {
