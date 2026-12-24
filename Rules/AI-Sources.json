@@ -26,15 +26,15 @@
   },
   "sources": {
     "anthropic": {
-      "sha256": "d956bc8d925a5f393df587163149328a2f671569e0bc31c84d9a34da283b118d",
+      "sha256": "e2e4c2cc56021927b9c20166a071c41a6e95dc9853b4616943d10572dfa61aa6",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/anthropic.json"
     },
     "google-gemini": {
-      "sha256": "2a25a2bba988ce35ce07834a7249b8b67aacf73f8f6cbd81f8843cad7a154146",
+      "sha256": "401d1558a259031739d018c2cfa1f5b35b1d3e1fabe68c65cac5df6aa6c8ffb7",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google-gemini.json"
     },
     "openai": {
-      "sha256": "03e9dbeccd09341c1f116f1009945e872038449e1957c4fd77fa15b3af1f88d5",
+      "sha256": "7c65a395addd1e795bbf46fec7e64664c0c3fbec856e68f5654d6cdf464327d4",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/openai.json"
     },
     "sukka_domains": {
