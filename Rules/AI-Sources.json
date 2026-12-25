@@ -1,6 +1,6 @@
 {
   "checks": {
-    "all_provider_domain_samples": 180,
+    "all_provider_domain_samples": 177,
     "negative_domain_samples": 14,
     "positive_domain_samples": 19
   },
@@ -17,7 +17,7 @@
   ],
   "files": {
     "AI-Sukka.list": "f43f14ebf7ce411bd47f44bd89056efebf02cc3984b5dcc83e51b92686633246",
-    "AI-Supplement.list": "60d7481d05d90f96b50618bfa089c5cccdf4d3e17e5017e954f5bf6246e6bfaa",
+    "AI-Supplement.list": "2f78f72a2bfbc007fb45afc8827f24a21ccaa3d6e9fefcaaf482b351181a5739",
     "AI-Voice-IP.list": "4e536288ea28cdc3bd60977f5ee1fa18049c3caaf9b5b54a19f47c1f14b4d205"
   },
   "licenses": {
@@ -30,7 +30,7 @@
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/anthropic.json"
     },
     "google-gemini": {
-      "sha256": "401d1558a259031739d018c2cfa1f5b35b1d3e1fabe68c65cac5df6aa6c8ffb7",
+      "sha256": "69b8dcc426b7c33dd472a1c17e040dec152f96cf92c887885a6f12737a20f8bb",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/google-gemini.json"
     },
     "openai": {
