@@ -27,6 +27,7 @@ DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,stitch.googleapis.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.google.dev
@@ -66,6 +67,7 @@ DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,searchgpt.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-WILDCARD,chatgpt-async-webps-prod-*.webpubsub.azure.com
